@@ -330,3 +330,7 @@ main p,main li,main td,main th,.footer a,.footer p{overflow-wrap:anywhere}
 .res h4{font-size:17px;margin:0 0 4px}
 .res p{font-size:14.5px;line-height:1.55;margin:0;opacity:.9}
 @media(max-width:768px){.resgrid{grid-template-columns:1fr}}
+
+/* keep tables on the problem pages inside the screen on phones */
+@media (max-width:768px){table.np-fit{min-width:0 !important;width:100% !important;table-layout:auto}table.np-fit th,table.np-fit td{overflow-wrap:anywhere;word-break:normal}}
+@media (max-width:768px){table.np-fit th,table.np-fit td{min-width:0 !important;padding:10px 10px}}
